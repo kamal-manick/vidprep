@@ -1,0 +1,39 @@
+# FFmpeg binaries -- download from https://www.gyan.dev/ffmpeg/builds/
+ffmpeg_bin/*.exe
+ffmpeg_bin/*.dll
+
+# Whisper model cache -- downloaded automatically on first transcription
+models/
+
+# Temporary processing output files
+temp/
+
+# Application logs
+logs/
+
+# Python virtual environment
+.venv/
+Lib/
+Include/
+Scripts/
+pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Distribution packages
+*.zip
+*.egg-info/
+dist/
+build/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+*.local.json
