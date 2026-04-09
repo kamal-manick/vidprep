@@ -108,7 +108,7 @@ Gradio needs a brief window after a handler returns to copy output files to its 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/vidprep.git
+git clone https://github.com/kamal-manick/vidprep.git
 cd vidprep
 ```
 
